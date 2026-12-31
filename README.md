@@ -1,6 +1,9 @@
 <p align="center">
   <img src="assets/ccos_icon.webp" width="128" height="128" alt=""><br>
-  <img src="assets/title.svg" width="260" height="62" alt="CraftCosmetics · 更灵动的高性能 Minecraft 时装插件">
+  <img src="assets/title.svg" width="260" height="62" alt="CraftCosmetics · 更灵动的高性能 Minecraft 时装插件"><br>
+  <a href="https://www.minebbs.com/resources/craftcosmetics.17913/"><img src="assets/badge-minebbs.png" width="86" height="24" alt="MineBBS"></a>&nbsp;
+  <a href="https://ifdian.net/a/StarXun"><img src="assets/badge-resource.png" width="86" height="24" alt="获取资源"></a>&nbsp;
+  <a href="https://qm.qq.com/cgi-bin/qm/qr?k=rKtUGgD6E7GBA8d4XdL00Rk4cMGAFz4j"><img src="assets/badge-help.png" width="86" height="24" alt="获取帮助"></a>
 </p>
 
 ### 前言
@@ -98,16 +101,3 @@
 ### 衣柜
 
 ![衣柜试穿](assets/2026-12-16_23.14.35.webp)
-
----
-
-### 服务条款
-
-❌ **转售**<br>
-您不得转售此产品。
-
-❌ **不予退款**<br>
-若已下载资源，恕不退款。
-
-❌ **禁止转载**<br>
-您**不得**将此产品提供给无需访问权限的人员。若产品在您的项目范围外被共享，您将承担相应责任。
