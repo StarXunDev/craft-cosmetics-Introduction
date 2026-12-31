@@ -1,17 +1,3 @@
-# [CraftCosmetics](https://www.minebbs.com/resources/craftcosmetics.17913/) `26.12.4-SNAPSHOT`
-
-**原创 · 付费 · 闭源 · 娱乐**　 [Star_Xun](https://www.minebbs.com/members/star-xun.150609/) · 2026/08/19　 [获取资源](https://ifdian.net/a/StarXun)
-
-| 资源信息 | 详情 |
-| --- | --- |
-| 插件中文名称 | 时装工艺 |
-| 插件英文名称 | CraftCosmetics |
-| 原帖地址 | [爱发电 · Star_Xun](https://ifdian.net/a/StarXun) |
-| 支持的核心（服务端） | Paper、Folia、Purpur |
-| 语言支持 | 多语言 |
-| 前置组件 | [CraftEngine](https://www.minebbs.com/resources/craftengine.11281)（必需）<br>[ItemsAdder](https://www.spigotmc.org/resources/73355)（可选）<br>[Oraxen](https://www.spigotmc.org/resources/72448)（可选）<br>[Nexo](https://polymart.org/resource/nexo.6901)（可选）<br>[PacketEvents](https://modrinth.com/plugin/packetevents)（必需）<br>[CustomNameplate](https://www.minebbs.com/resources/customnameplates.7530)（可选）<br>[LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)（可选） |
-| 适配版本（Java） | 26.x、1.21 |
-
 <p align="center">
   <img src="assets/ccos_icon.webp" width="128" height="128" alt="CraftCosmetics">
 </p>
