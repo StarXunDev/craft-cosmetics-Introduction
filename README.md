@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/ccos_icon.webp" width="128" height="128" alt="CraftCosmetics">
 </p>
-<h2 align="center">CraftCosmetics</h2>
+<h3 align="center">CraftCosmetics</h3>
 <p align="center">更灵动的高性能 Minecraft 时装插件</p>
 
 ### 前言
