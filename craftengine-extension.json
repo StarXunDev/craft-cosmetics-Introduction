@@ -1,0 +1,15 @@
+{
+  "name": {
+    "en": "CraftCosmetics",
+    "zh-Hans": "CraftCosmetics"
+  },
+  "author": {
+    "en": "Star_Xun",
+    "zh-Hans": "Star_Xun"
+  },
+  "description": {
+    "en": "A high-performance Minecraft plugin that brings cosmetics to life.",
+    "zh-Hans": "更灵动的高性能 Minecraft 时装插件"
+  },
+  "icon": "assets/ccos_icon.webp"
+}
