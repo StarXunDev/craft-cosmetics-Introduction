@@ -12,5 +12,6 @@
     "zh-Hans": "更灵动的高性能 Minecraft 时装插件"
   },
   "icon": "assets/ccos_icon.webp",
+  "background": "assets/banner.png",
   "qq": "3147608981"
 }
